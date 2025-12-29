@@ -1,0 +1,10 @@
+
+ ==============================================
+			 <-- TAREFAS FEITAS -->
+  ==============================================
+  
+  --> 2 nuvems adicionadas
+  --> mapa provisorio para testes adicionado
+  --> colisao funcionando
+  --> inimigo segue o player
+  
